@@ -3,6 +3,9 @@
 1. applied "Github Copilot Modernization" Extension, https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure
 - upgrading java 17 LTS to 2025, see [details](.github/modernize/java-upgrade/java-25-upgrade-1795984605)
 
+2. fix setup for testing with vscode testing extension..
+- register java 25 system-wide, providing sudo to Copilot!! (symlink restored)
+- adjust .vscode/settings.json
 
 # original
 
