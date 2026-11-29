@@ -25,6 +25,10 @@
   - naming conventions applied
   - final and unused parameter cleanups
 
+6. add behavior test for method "TennisGame#wonPoint" about player names, running over all TennisGame implementations
+- exposes different limitations and lack of spec
+- see [details](java/test-game-behavior.md)
+
 # original
 
 _Support this and all my katas via [Patreon](https://www.patreon.com/EmilyBache)_

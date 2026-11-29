@@ -2,7 +2,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.util.stream.Stream;
 
-import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
@@ -90,9 +89,15 @@ public class TennisTest {
         checkAllScores(player1Points, player2Points, "Current score: " + expectedScore + ", enjoy your game!", game);
     }
 
-    @Test
-    public void checkPlayerNameTennisGame1() {
-        TennisGame game = new TennisGame1("Bratt", "Greg");
+    public static Stream<Class<? extends TennisGame>> getAllTennisGameClasses() {
+        return Stream.of(TennisGame1.class, TennisGame2.class, TennisGame3.class, TennisGame4.class, TennisGame5.class,
+                TennisGame6.class, TennisGame7.class);
+    }
+
+    @ParameterizedTest
+    @MethodSource("getAllTennisGameClasses")
+    public void checkPlayerNameTolerance(Class<? extends TennisGame> gameClass) throws ReflectiveOperationException {
+        TennisGame game = gameClass.getDeclaredConstructor(String.class, String.class).newInstance("Bratt", "Greg");
         game.wonPoint("Bratt"); // only test name of first player
         game.wonPoint("Greg");
         game.wonPoint("Steffi"); // tolerated as "not Bratt"
