@@ -11,6 +11,20 @@
 - see [details](.vscode/infer-formatter.md)
 - surprise: inconsistent style, changes unavoidable!
 
+4. implement test case for using player name in wonPoint()
+- fix impl, add note for testing only name of 1st player
+
+5. ask Copilot to fix all problems with TennisGame1.java
+- see [details](java/refactor-TennisGame1.md)
+- interesting reasoning for "named package" decision!
+- problem "unused method parameter" must remain for interface stability
+- can consider suppressing rule sonarqube(java:S1172)
+- actual refactoring improvements:
+  - code readability massively improved, mostly due to "extract method"
+  - cognitive complexity reduced!
+  - naming conventions applied
+  - final and unused parameter cleanups
+
 # original
 
 _Support this and all my katas via [Patreon](https://www.patreon.com/EmilyBache)_
