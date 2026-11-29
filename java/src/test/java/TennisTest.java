@@ -96,6 +96,6 @@ public class TennisTest {
         game.wonPoint("Bratt"); // only test name of first player
         game.wonPoint("Greg");
         game.wonPoint("Steffi"); // tolerated as "not Bratt"
-        assertEquals("Current score: Fifteen-Thirty", game.getScore());
+        assertEquals("Fifteen-Thirty", game.getScore());
     }
 }

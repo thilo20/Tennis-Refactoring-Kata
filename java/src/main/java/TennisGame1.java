@@ -12,9 +12,9 @@ public class TennisGame1 implements TennisGame {
     }
 
     public void wonPoint(String playerName) {
-        if (playerName == "player1")
+        if (player1Name.equals(playerName))
             m_score1 += 1;
-        else
+        else // implied: not player1, so must be player2
             m_score2 += 1;
     }
 
