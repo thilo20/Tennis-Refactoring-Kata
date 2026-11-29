@@ -1,4 +1,4 @@
-# My personal notes
+# My personal notes (java)
 
 1. applied "Github Copilot Modernization" Extension, https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure
 - upgrading java 17 LTS to 2025, see [details](.github/modernize/java-upgrade/java-25-upgrade-1795984605)
@@ -6,6 +6,10 @@
 2. fix setup for testing with vscode testing extension..
 - register java 25 system-wide, providing sudo to Copilot!! (symlink restored)
 - adjust .vscode/settings.json
+
+3. infer formatter settings from [TennisGame1.java](java/src/main/java/TennisGame1.java)
+- see [details](.vscode/infer-formatter.md)
+- surprise: inconsistent style, changes unavoidable!
 
 # original
 
