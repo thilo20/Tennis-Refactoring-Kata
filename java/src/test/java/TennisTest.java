@@ -1,8 +1,9 @@
-import org.junit.jupiter.params.ParameterizedTest;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.util.stream.Stream;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.MethodSource;
 
 public class TennisTest {
@@ -87,5 +88,14 @@ public class TennisTest {
     public void checkAllScoresTennisGame7(int player1Points, int player2Points, String expectedScore) {
         TennisGame game = new TennisGame7("player1", "player2");
         checkAllScores(player1Points, player2Points, "Current score: " + expectedScore + ", enjoy your game!", game);
+    }
+
+    @Test
+    public void checkPlayerNameTennisGame1() {
+        TennisGame game = new TennisGame1("Bratt", "Greg");
+        game.wonPoint("Bratt"); // only test name of first player
+        game.wonPoint("Greg");
+        game.wonPoint("Steffi"); // tolerated as "not Bratt"
+        assertEquals("Current score: Fifteen-Thirty", game.getScore());
     }
 }
