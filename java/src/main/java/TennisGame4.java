@@ -20,12 +20,11 @@ public class TennisGame4 implements TennisGame {
 
     @java.lang.Override
     public String getScore() {
-        TennisResult result = new Deuce(
-                this, new GameServer(
-                        this, new GameReceiver(
-                                this, new AdvantageServer(
-                                        this, new AdvantageReceiver(
-                                                this, new DefaultResult(this)))))).getResult();
+        TennisResult result = new Deuce(this,
+                new GameServer(this,
+                        new GameReceiver(this,
+                                new AdvantageServer(this, new AdvantageReceiver(this, new DefaultResult(this))))))
+                .getResult();
         return result.format();
     }
 
@@ -160,7 +159,7 @@ class AdvantageReceiver implements ResultProvider {
 
 class DefaultResult implements ResultProvider {
 
-    private static final String[] scores = {"Love", "Fifteen", "Thirty", "Forty"};
+    private static final String[] scores = { "Love", "Fifteen", "Thirty", "Forty" };
 
     private final TennisGame4 game;
 

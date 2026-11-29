@@ -18,8 +18,7 @@ public class TennisGame7 implements TennisGame {
 
     }
 
-    public String getScore()
-    {
+    public String getScore() {
         String result = "Current score: ";
 
         if (player1Score == player2Score)
@@ -44,20 +43,27 @@ public class TennisGame7 implements TennisGame {
         else if (player1Score >= 4 || player2Score >= 4)
         {
             // end-game score
-            if (player1Score - player2Score == 1) {
+            if (player1Score - player2Score == 1)
+            {
                 result += "Advantage " + player1Name;
-            } else if (player1Score - player2Score == -1) {
+            }
+            else if (player1Score - player2Score == -1)
+            {
                 result += "Advantage " + player2Name;
-            } else if (player1Score - player2Score >= 2) {
+            }
+            else if (player1Score - player2Score >= 2)
+            {
                 result += "Win for " + player1Name;
-            } else {
+            }
+            else
+            {
                 result += "Win for " + player2Name;
             }
         }
         else
         {
             // regular score
-            result +=  switch (player1Score)
+            result += switch (player1Score)
             {
                 case 0 -> "Love";
                 case 1 -> "Fifteen";
@@ -65,7 +71,7 @@ public class TennisGame7 implements TennisGame {
                 default -> "Forty";
             };
             result += "-";
-            result +=  switch (player2Score)
+            result += switch (player2Score)
             {
                 case 0 -> "Love";
                 case 1 -> "Fifteen";
