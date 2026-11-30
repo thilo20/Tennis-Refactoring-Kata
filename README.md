@@ -1,3 +1,36 @@
+# My personal notes (java)
+
+1. applied "Github Copilot Modernization" Extension, https://marketplace.visualstudio.com/items?itemName=vscjava.migrate-java-to-azure
+- upgrading java 17 LTS to 2025, see [details](.github/modernize/java-upgrade/java-25-upgrade-1795984605)
+
+2. fix setup for testing with vscode testing extension..
+- register java 25 system-wide, providing sudo to Copilot!! (symlink restored)
+- adjust .vscode/settings.json
+
+3. infer formatter settings from [TennisGame1.java](java/src/main/java/TennisGame1.java)
+- see [details](.vscode/infer-formatter.md)
+- surprise: inconsistent style, changes unavoidable!
+
+4. implement test case for using player name in wonPoint()
+- fix impl, add note for testing only name of 1st player
+
+5. ask Copilot to fix all problems with TennisGame1.java
+- see [details](java/refactor-TennisGame1.md)
+- interesting reasoning for "named package" decision!
+- problem "unused method parameter" must remain for interface stability
+- can consider suppressing rule sonarqube(java:S1172)
+- actual refactoring improvements:
+  - code readability massively improved, mostly due to "extract method"
+  - cognitive complexity reduced!
+  - naming conventions applied
+  - final and unused parameter cleanups
+
+6. add behavior test for method "TennisGame#wonPoint" about player names, running over all TennisGame implementations
+- exposes different limitations and lack of spec
+- see [details](java/test-game-behavior.md)
+
+# original
+
 _Support this and all my katas via [Patreon](https://www.patreon.com/EmilyBache)_
 
 # Tennis Refactoring Kata

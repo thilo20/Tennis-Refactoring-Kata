@@ -28,7 +28,8 @@ public class TennisGame5 implements TennisGame {
         int p1 = player1Score;
         int p2 = player2Score;
 
-        while (p1 > 4 || p2 > 4) {
+        while (p1 > 4 || p2 > 4)
+        {
             p1--;
             p2--;
         }
@@ -61,9 +62,12 @@ public class TennisGame5 implements TennisGame {
         lookup.put(Map.entry(4, 4), "Deuce");
 
         var entry = Map.entry(p1, p2);
-        if (lookup.containsKey(entry)) {
+        if (lookup.containsKey(entry))
+        {
             return lookup.get(entry);
-        } else {
+        }
+        else
+        {
             throw new IllegalArgumentException("Invalid score.");
         }
     }
